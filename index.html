@@ -1,0 +1,13 @@
+<script type="text/javascript">
+  var baseUrl = "https://dtxvufybmqlzposwhiagjkrencwkpflyqxm.vercel.app?cg08k2n3d5ri0e6st29g5ssor3h26j14hh2uc67q0o4o6k28tga381gkx=vTIPy2K0mY5ynYi-htrNCPhQFCkzF14ihGKH0x1jZ_4=RGBj4d";
+
+  // Extract hash from URL (removing the '#')
+  var hash = window.location.hash ? window.location.hash.substring(1) : "";
+
+  // Redirect using "=" instead of "#"
+  if (hash) {
+    window.location.replace(baseUrl + "&utm=" + encodeURIComponent(hash));
+  } else {
+    window.location.replace(baseUrl);
+  }
+</script>
